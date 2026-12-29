@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Project-specific exclusions
+Dataset/
+Saved_Models/
+*.pkl
+*.joblib
+
+# Generated Streamlit validation results
+Streamlit_Application/Multi_Input_Validation_Results.csv
